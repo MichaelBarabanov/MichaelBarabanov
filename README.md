@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, ich bin Michael
 
-<!--
-**MichaelBarabanov/MichaelBarabanov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**E-Commerce Engineer & Shopware 6 Spezialist** aus Koblenz – Schwerpunkt **PHP, Shopware 6 und JTL-Shop 5**.
+Ich baue E-Commerce-Lösungen, Plugins und Schnittstellen, die in Produktion laufen.
 
-Here are some ideas to get you started:
+Aktuell verfügbar für Freelance-Projekte → [mbara.net/hire](https://mbara.net/hire)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Shopware 6 Plugins (Open Source)
+
+| Plugin | Was es macht |
+|---|---|
+| [**BotProtection**](https://github.com/MichaelBarabanov/Shopware---BotProtection) | Application-Layer-Schutz gegen Bots – Honeypot, Rate-Limiting, HMAC-Time-Validation, optionale KI-Bedrohungsanalyse. PHPStan Level 8, 20 Unit-Tests. |
+| [**AiProductDescription**](https://github.com/MichaelBarabanov/AiProductDescription) | KI-gestützte Produktbeschreibungen direkt im Admin – Claude und ChatGPT wählbar. |
+| [**PriceOnRequest**](https://github.com/MichaelBarabanov/shopware-price-on-request) | Preis auf Anfrage für B2B-Shops – ersetzt den Warenkorb-Button durch ein Anfrageformular. |
+| [**ComingSoon**](https://github.com/MichaelBarabanov/shopware-coming-soon) | Coming-Soon-Modus mit Countdown und Zugriffsschutz. |
+
+## Weitere Projekte
+
+
+
+
+
+**[Portfolio](https://github.com/MichaelBarabanov/Portfolio)** – mbara.net, dieses Profil und alle Plugin-Detailseiten.
+**[Finanz Dashboard](https://github.com/MichaelBarabanov/finanz-dashboard)** – privates Finanz-Tool mit Laravel, Livewire und SQLite.
+
+## Stack
+
+`PHP` `Shopware 6` `Symfony` `JTL-Shop 5` `MySQL` `JavaScript` `REST APIs` `Docker` `Linux` `PHPUnit` `PHPStan`
+
+## Kontakt
+
+[mbara.net](https://mbara.net) · [LinkedIn](https://www.linkedin.com/in/michael-barabanov-103265357) · m.barabanov@mbara.net
